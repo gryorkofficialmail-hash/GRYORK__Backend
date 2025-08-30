@@ -1,0 +1,7 @@
+Django
+pandas
+openpyxl
+gspread
+google-auth
+django-filter
+Pillow
